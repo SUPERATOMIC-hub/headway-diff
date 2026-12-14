@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-label="Scheduled departures" font-family="Arial, sans-serif" fill="#142f41">
+<title>Scheduled departures</title>
+<rect width="960" height="292" fill="#f3f6f7" rx="16"/>
+<text x="30" y="42" font-size="21" font-weight="700">Scheduled departures</text>
+<rect x="737" y="27" width="17" height="13" fill="#ffd8b8" stroke="#bc451a" rx="3"/>
+<text x="765" y="40" font-size="16" fill="#bc451a">Gap &gt; 15 min</text>
+<path d="M154.0,72 V235" stroke="#ccd7dc" stroke-dasharray="4 4"/>
+<text x="154.0" y="264" text-anchor="middle" font-size="15">07:00</text>
+<path d="M278.67,72 V235" stroke="#ccd7dc" stroke-dasharray="4 4"/>
+<text x="278.67" y="264" text-anchor="middle" font-size="15">07:20</text>
+<path d="M403.33,72 V235" stroke="#ccd7dc" stroke-dasharray="4 4"/>
+<text x="403.33" y="264" text-anchor="middle" font-size="15">07:40</text>
+<path d="M528.0,72 V235" stroke="#ccd7dc" stroke-dasharray="4 4"/>
+<text x="528.0" y="264" text-anchor="middle" font-size="15">08:00</text>
+<path d="M652.67,72 V235" stroke="#ccd7dc" stroke-dasharray="4 4"/>
+<text x="652.67" y="264" text-anchor="middle" font-size="15">08:20</text>
+<path d="M777.33,72 V235" stroke="#ccd7dc" stroke-dasharray="4 4"/>
+<text x="777.33" y="264" text-anchor="middle" font-size="15">08:40</text>
+<path d="M902.0,72 V235" stroke="#ccd7dc" stroke-dasharray="4 4"/>
+<text x="902.0" y="264" text-anchor="middle" font-size="15">09:00</text>
+<rect x="590.33" y="169" width="187.00" height="56" fill="#ffd8b8" rx="5"><title>30 min</title></rect>
+<text x="683.83" y="161" text-anchor="middle" fill="#bc451a" font-size="16" font-weight="700">30 min</text>
+<text x="30" y="99" font-size="19" font-weight="700" fill="#142f41">Before</text>
+<text x="30" y="121" font-size="15">13 trips</text>
+<path d="M154,102 H902" stroke="#142f41" stroke-opacity=".24" stroke-width="2"/>
+<path d="M154.0,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>07:00:00 × 1</title></path>
+<path d="M216.33,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>07:10:00 × 1</title></path>
+<path d="M278.67,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>07:20:00 × 1</title></path>
+<path d="M341.0,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>07:30:00 × 1</title></path>
+<path d="M403.33,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>07:40:00 × 1</title></path>
+<path d="M465.67,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>07:50:00 × 1</title></path>
+<path d="M528.0,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>08:00:00 × 1</title></path>
+<path d="M590.33,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>08:10:00 × 1</title></path>
+<path d="M652.67,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>08:20:00 × 1</title></path>
+<path d="M715.0,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>08:30:00 × 1</title></path>
+<path d="M777.33,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>08:40:00 × 1</title></path>
+<path d="M839.67,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>08:50:00 × 1</title></path>
+<path d="M902.0,88 v28" stroke="#142f41" stroke-width="5" stroke-linecap="round"><title>09:00:00 × 1</title></path>
+<text x="30" y="194" font-size="19" font-weight="700" fill="#007362">After</text>
+<text x="30" y="216" font-size="15">11 trips</text>
+<path d="M154,197 H902" stroke="#007362" stroke-opacity=".24" stroke-width="2"/>
+<path d="M154.0,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>07:00:00 × 1</title></path>
+<path d="M216.33,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>07:10:00 × 1</title></path>
+<path d="M278.67,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>07:20:00 × 1</title></path>
+<path d="M341.0,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>07:30:00 × 1</title></path>
+<path d="M403.33,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>07:40:00 × 1</title></path>
+<path d="M465.67,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>07:50:00 × 1</title></path>
+<path d="M528.0,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>08:00:00 × 1</title></path>
+<path d="M590.33,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>08:10:00 × 1</title></path>
+<path d="M777.33,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>08:40:00 × 1</title></path>
+<path d="M808.5,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>08:45:00 × 1</title></path>
+<path d="M839.67,183 v28" stroke="#007362" stroke-width="5" stroke-linecap="round"><title>08:50:00 × 1</title></path>
+</svg>

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "headway-diff"
+version = "0.1.0"
+description = "Compare fixed-route transit schedules at a boarding stop, offline or in CI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+headway-diff = "headway_diff.__main__:main"
+
+[tool.setuptools]
+packages = ["headway_diff"]
